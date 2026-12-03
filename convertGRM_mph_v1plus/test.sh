@@ -10,6 +10,6 @@
 
 cd /home/uqlyengo/h2WGS/splitGRM/
 
-srun ./splitGRM --grm ../16grms_pgen/WGS_GRM --ngrp 3 --out WGS_GRM
+srun ./convertGRM_plus --grm ../16grms_pgen/WGS_GRM --out WGS_GRM
 
 
